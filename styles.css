@@ -1,0 +1,3 @@
+body{font-family:'Segoe UI',sans-serif;}
+.card{border-radius:10px;}
+.logs-box{max-height:200px;overflow-y:auto;background:#f1f1f1;color:#333;padding:10px;border-radius:6px;font-family:monospace;}
